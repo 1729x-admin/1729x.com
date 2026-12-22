@@ -112,10 +112,18 @@ footer {
 }
 
 @media (max-width: 560px) {
-  body { padding: 28px 20px; font-size: 19px; }
-  header { margin-bottom: 56px; }
-  nav { column-gap: 14px; }
-  .home h1 { margin: 40px 0 48px; }
-  .branches a { grid-template-columns: 1fr; }
-  h1 { font-size: 40px; }
+  body { padding: 24px 20px; font-size: 17px; }
+  header { margin-bottom: 44px; }
+  nav { column-gap: 14px; font-size: 16px; }
+  .home h1 { margin: 12px 0 28px; }
+  .home h1 .logo { height: 34px; }
+  .branches a { grid-template-columns: 1fr; gap: 2px; padding: 12px 0; }
+  .branches strong { font-size: 21px; }
+  .branches span { font-size: 16px; line-height: 1.4; }
+  h1 { font-size: 34px; }
+  h2 { margin-top: 44px; font-size: 18px; }
+  .intro { margin-top: 14px; }
+  .posts time, small, .note, footer { font-size: 15px; }
+  input, textarea { font-size: 16px; }
+  footer { margin-top: 64px; }
 }

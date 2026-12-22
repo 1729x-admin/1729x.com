@@ -102,6 +102,18 @@ h2 { margin-top: 72px; padding-bottom: 12px; border-bottom: 1px solid var(--line
 .posts time { flex: none; font-size: 17px; color: var(--dim); }
 .empty { padding: 16px 0; color: var(--dim); }
 
+/* post */
+.date { margin-top: 16px; font-size: 17px; color: var(--dim); }
+article video { display: block; width: 100%; max-width: 360px; height: auto; margin: 40px auto; border-radius: 4px; background: #0b0b0c; }
+article p + p, article h2 + p { margin-top: 20px; }
+article h2 { margin-top: 56px; padding: 0; border: 0; font-size: 28px; line-height: 1.2; }
+article strong { font-weight: 500; }
+.numbers { margin-top: 20px; border-top: 1px solid var(--line); font-size: 17px; }
+.numbers div { padding: 14px 0; border-bottom: 1px solid var(--line); }
+.numbers dt { font-weight: 500; }
+.numbers .source { color: var(--dim); }
+.numbers a { text-decoration: underline; text-underline-offset: 3px; }
+
 footer {
   display: flex;
   flex-wrap: wrap;
@@ -123,7 +135,10 @@ footer {
   h1 { font-size: 34px; }
   h2 { margin-top: 44px; font-size: 18px; }
   .intro { margin-top: 14px; }
-  .posts time, small, .note, footer { font-size: 15px; }
+  article h2 { margin-top: 40px; font-size: 23px; }
+  article video { max-width: 300px; margin: 28px auto; }
+  .numbers { font-size: 16px; }
+  .date, .posts time, small, .note, footer { font-size: 15px; }
   input, textarea { font-size: 16px; }
   footer { margin-top: 64px; }
 }

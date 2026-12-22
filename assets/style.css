@@ -43,7 +43,7 @@ nav { display: flex; flex-wrap: wrap; gap: 4px 20px; font-size: 17px; color: var
 .branches { border-top: 1px solid var(--line); }
 .branches a {
   display: grid;
-  grid-template-columns: 180px 1fr;
+  grid-template-columns: 180px 1fr auto;
   align-items: baseline;
   gap: 4px 24px;
   padding: 22px 0;
@@ -129,9 +129,9 @@ footer {
   nav { column-gap: 14px; font-size: 16px; }
   .home h1 { margin: 12px 0 28px; }
   .home h1 .logo { height: 34px; }
-  .branches a { grid-template-columns: 1fr; gap: 2px; padding: 12px 0; }
+  .branches a { grid-template-columns: 1fr auto; gap: 2px 16px; padding: 12px 0; }
   .branches strong { font-size: 21px; }
-  .branches span { font-size: 16px; line-height: 1.4; }
+  .branches span { grid-row: 2; grid-column: 1 / -1; font-size: 16px; line-height: 1.4; }
   h1 { font-size: 34px; }
   h2 { margin-top: 44px; font-size: 18px; }
   .intro { margin-top: 14px; }

@@ -33,13 +33,33 @@
 
 <main>
   <h1><img class="logo" src="/assets/logo.svg" alt="1729x" width="770" height="228"></h1>
-  <ul class="branches">
-    <li><a href="/wealth/"><strong>Wealth</strong><span>How value is created, and why it matters.</span><small>1 post</small></a></li>
-    <li><a href="/tech/"><strong>Tech</strong><span>What we build and what it changes.</span><small>1 post</small></a></li>
-    <li><a href="/science/"><strong>Science</strong><span>Mathematics, the natural world and how we know.</span><small>1 post</small></a></li>
-    <li><a href="/society/"><strong>Society</strong><span>Politics, culture, history and education.</span><small>1 post</small></a></li>
-    <li><a href="/philosophy/"><strong>Philosophy</strong><span>Truth, mind and how to live.</span></a></li>
+  <p class="tagline">Are you a Ramanujan?</p>
+  <nav class="filter" aria-label="Posts by branch">
+    <a href="/" data-branch="all" aria-current="true">All</a>
+    <a href="/wealth/" data-branch="wealth">Wealth</a>
+    <a href="/tech/" data-branch="tech">Tech</a>
+    <a href="/science/" data-branch="science">Science</a>
+    <a href="/society/" data-branch="society">Society</a>
+    <a href="/philosophy/" data-branch="philosophy">Philosophy</a>
+  </nav>
+  <!-- Every post goes here, newest first. The page shows the latest 8 of the chosen branch. -->
+  <ul class="posts" id="posts">
+    <li data-branch="science"><a href="/science/cure-ageing/"><img src="/science/cure-ageing/thumb.svg" alt="" width="56" height="56"><span><strong>Cure ageing</strong><small>Science · <time datetime="2026-12-25">Dec 25, 2026</time></small></span></a></li>
+    <li data-branch="society"><a href="/society/builders-not-government-jobs/"><img src="/society/builders-not-government-jobs/thumb.svg" alt="" width="56" height="56"><span><strong>India needs builders, not more government jobs</strong><small>Society · <time datetime="2026-12-24">Dec 24, 2026</time></small></span></a></li>
+    <li data-branch="tech"><a href="/tech/use-more-energy/"><img src="/tech/use-more-energy/thumb.svg" alt="" width="56" height="56"><span><strong>India should use far more energy, not less</strong><small>Tech · <time datetime="2026-12-23">Dec 23, 2026</time></small></span></a></li>
+    <li data-branch="wealth"><a href="/wealth/production-not-redistribution/"><img src="/wealth/production-not-redistribution/thumb.svg" alt="" width="56" height="56"><span><strong>Production, not redistribution, is India’s only way up</strong><small>Wealth · <time datetime="2026-12-22">Dec 22, 2026</time></small></span></a></li>
   </ul>
+  <p class="empty" id="empty" hidden>No posts yet.</p>
+
+  <section class="subscribe">
+    <h2>Get new posts by email</h2>
+    <form action="https://1729x.us5.list-manage.com/subscribe/post?u=73f5f184e84402716d320e4fe&amp;id=606d537b07&amp;f_id=00be96e4f0" method="post" target="_blank">
+      <input type="email" name="EMAIL" placeholder="you@example.com" aria-label="Email address" autocomplete="email" required>
+      <div class="trap" aria-hidden="true"><input type="text" name="b_73f5f184e84402716d320e4fe_606d537b07" tabindex="-1" value="" autocomplete="off"></div>
+      <button class="button" type="submit">Subscribe</button>
+    </form>
+    <p class="note" role="status"></p>
+  </section>
 
   <section id="about">
     <h2>About 1729x</h2>
@@ -61,5 +81,6 @@
   <a href="https://www.instagram.com/1729x.official/" rel="me">Instagram</a>
 </footer>
 
+<script src="/assets/site.js" defer></script>
 </body>
 </html>
